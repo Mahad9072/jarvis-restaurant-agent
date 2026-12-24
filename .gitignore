@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+data/*.db
+node_modules/
+.next/
+.env
+
+# Private outreach material (phone numbers, pitch strategy) — never publish
+docs/OUTREACH_LIST.md
+docs/PITCH_MESSAGES.md
